@@ -1,0 +1,32 @@
+# --- Unity Folders to Ignore ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]nityConfiguration.gen.json
+
+Assets/PencilPipe/PencilPipeSettings.asset
+
+
+# --- Blender Backup Files ---
+*.blend1
+*.blend2
+*~
+
+# --- OS & IDE Specifics ---
+.DS_Store
+[Th]umbs.db
+*.swp
+.vs/
+.vscode/
+*.user
+*.userprefs
+*.csproj
+*.sln
+*.suo
+
+# --- Unity Native Meta Files ---
+# NEVER ignore .meta files; they store your GUIDs and Import Settings
+!*.meta
